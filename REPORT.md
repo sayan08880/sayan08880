@@ -1,5 +1,4 @@
-# Project Portfolio Report
-
+# Project Report
 **Scope:** This report introduces all nine application repositories in the `sayan08880` account. The profile repository itself contains this portfolio page and is not counted as a separate application. This report is based on repository READMEs and key application files inspected on 2026-12-18, and is saved as `REPORT.md` in the profile repository.
 
 ## Portfolio at a glance
