@@ -94,42 +94,63 @@ Git
 
 # 🔥 Featured Projects
 
+I build practical projects across web development, AI, machine learning, networking, and real-time applications. Here is an introduction to the projects in my repositories:
+
 <table align="center">
 <tr align="center">
     <th>Project</th>
-    <th>Description</th>
+    <th>Introduction</th>
+    <th>Technologies</th>
 </tr>
 
-<tr align="center">
-    <td>Virtual Line System</td>
-    <td>A smart web-based queue management system built with Flask and Firebase, allowing users to join virtual queues instead of waiting in physical lines.</td>
+<tr>
+    <td><a href="https://github.com/sayan08880/ADVANCE-RENDERING-SYSTEM-ARS">Advance Rendering System (ARS)</a></td>
+    <td>A lightweight front-end framework for multi-page sites, with hash-based routing, reusable page fragments, caching, preloading, and rendering statistics.</td>
+    <td>HTML, CSS, JavaScript</td>
 </tr>
-
-<tr align="center">
-    <td>CYBERNET</td>
-    <td>A local admin and user workstation built with Flask and SQLite, featuring role-based access, user management, controlled file access, messaging, work assignments, and security logging.</td>
+<tr>
+    <td><a href="https://github.com/sayan08880/WHEATHER-APP">WHEATHER-APP</a></td>
+    <td>A weather dashboard for searched places and the user's location, with air-quality information, local clocks, and weather cards for cities around the world.</td>
+    <td>HTML, CSS, JavaScript, OpenWeather API</td>
 </tr>
-
-<tr align="center">
-    <td>Ollama Web UI</td>
-    <td>A locally hosted AI chat interface powered by Ollama, featuring streaming responses, file reading, Tavily web search, and Gmail integration.</td>
+<tr>
+    <td><a href="https://github.com/sayan08880/NETSPEED">NETSPEED</a></td>
+    <td>A browser-based internet speed tester that measures download, upload, ping, and jitter using the visitor's connection, and displays ISP and approximate location details.</td>
+    <td>Python, Flask, JavaScript, Cloudflare</td>
 </tr>
-
-<tr align="center">
-    <td>Cancer Prediction System</td>
-    <td>A machine learning-based cancer prediction application developed using Python and Logistic Regression.</td>
+<tr>
+    <td><a href="https://github.com/sayan08880/VIRTUAL-LINE-SYS">Virtual Line System</a></td>
+    <td>An appointment and queue management app that stores bookings in Firestore and sends scheduled email reminders.</td>
+    <td>Node.js, Express, Firestore, SMTP</td>
 </tr>
-
-<tr align="center">
-    <td>Private Chat Application</td>
-    <td>A private real-time messaging application with Firebase integration.</td>
+<tr>
+    <td><a href="https://github.com/sayan08880/CANCER-PREDICTION">Cancer Prediction</a></td>
+    <td>An educational web demo that applies a Logistic Regression model to selected medical measurements. It is not a medical diagnostic tool.</td>
+    <td>Python, Flask, pandas, scikit-learn</td>
 </tr>
-
-<tr align="center">
-    <td>World Weather & Clock</td>
-    <td>A weather forecasting and global timezone tracking application.</td>
+<tr>
+    <td><a href="https://github.com/sayan08880/PRIVATE-CHAT">Private Chat</a></td>
+    <td>A token-based real-time chat application with Firebase messaging, browser-side AES-GCM encryption, optional room passwords, and online presence.</td>
+    <td>Node.js, Express, Firebase, Web Crypto</td>
+</tr>
+<tr>
+    <td><a href="https://github.com/sayan08880/OLLAMA-UI">Ollama UI</a></td>
+    <td>A local AI chat interface with streaming model responses, file reading, optional Tavily web search, and Gmail reading and draft creation.</td>
+    <td>Python, Flask, Ollama, Tavily, Gmail API</td>
+</tr>
+<tr>
+    <td><a href="https://github.com/sayan08880/LIVE-LOCATION-TRACK">Live Location Tracker</a></td>
+    <td>A real-time map and location-history app for devices whose users have explicitly agreed to share their location.</td>
+    <td>Node.js, Express, Socket.IO, Leaflet</td>
+</tr>
+<tr>
+    <td><a href="https://github.com/sayan08880/TYPEME">TYPEME</a></td>
+    <td>A typing-practice app with stories, custom text, live WPM and accuracy statistics, themes, and keyboard sounds.</td>
+    <td>Node.js, Express, JavaScript, Web Audio</td>
 </tr>
 </table>
+
+For detailed workflows, setup instructions, integrations, and project-specific considerations, see the [portfolio project report](https://github.com/sayan08880/WHEATHER-APP/blob/main/REPORT.md).
 
 # 📊 GitHub Statistics
 <!--
