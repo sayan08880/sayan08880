@@ -150,7 +150,7 @@ I build practical projects across web development, AI, machine learning, network
 </tr>
 </table>
 
-For detailed workflows, setup instructions, integrations, and project-specific considerations, see the [portfolio project report](https://github.com/sayan08880/WHEATHER-APP/blob/main/REPORT.md).
+For detailed workflows, setup instructions, integrations, and project-specific considerations, see the [portfolio project report](REPORT.md).
 
 # 📊 GitHub Statistics
 <!--
