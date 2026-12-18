@@ -150,7 +150,7 @@ I build practical projects across web development, AI, machine learning, network
 </tr>
 </table>
 
-For detailed workflows, setup instructions, integrations, and project-specific considerations, see the [portfolio project report](REPORT.md).
+For detailed workflows, setup instructions, integrations, and project-specific considerations, see the [PROJECT REPORT](REPORT.md).
 
 # 📊 GitHub Statistics
 <!--
