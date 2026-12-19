@@ -1,5 +1,4 @@
 # Project Report
-**Scope:** This report introduces all nine application repositories in the `sayan08880` account. The profile repository itself contains this portfolio page and is not counted as a separate application. This report is based on repository READMEs and key application files inspected on 2026-12-18, and is saved as `REPORT.md` in the profile repository.
 
 ## Portfolio at a glance
 
@@ -217,13 +216,3 @@ The server is an Express application. It serves static files and exposes `GET /a
 Install Node.js 18+ dependencies with `npm install` and start with `npm start`; open `http://localhost:5000`. The service can use a different port through `PORT`. The practice content is kept in `public/stories/stories.json`; the main typing logic and interface live under `public/js/` and `public/css/`.
 
 ---
-
-## Cross-project operational checklist
-
-- Keep all API keys, OAuth files, Firebase service-account credentials, SMTP passwords, and admin secrets out of public source and Git history.
-- Add authentication and authorization to any API that exposes private records or destructive actions; rate limiting alone is insufficient.
-- Tell users when their IP address, location, email, chat text, or uploaded files are processed by an external service.
-- Use HTTPS for deployed applications that handle account credentials, geolocation, or private data.
-- Review data retention and deletion behavior, especially for Firestore appointments, Firebase chat, and location history.
-- Treat the cancer prediction app as an educational demo only, not a clinical decision system.
-- Run each repository's documented test/build command after changing its code; requirements differ by project.
