@@ -12,6 +12,7 @@
 | [PRIVATE-CHAT](https://github.com/sayan08880/PRIVATE-CHAT) | Token-based real-time chat backed by Firebase | Node.js, Express, Firebase Realtime Database, browser Web Crypto |
 | [OLLAMA-UI](https://github.com/sayan08880/OLLAMA-UI) | Local-model chat with optional web search, file reading, and Gmail assistance | Flask, Ollama, Python, Tavily, Google Gmail API; optional Qt/C++ desktop client |
 | [LIVE-LOCATION-TRACK](https://github.com/sayan08880/LIVE-LOCATION-TRACK) | Consent-based live location display and history for authorized devices | Node.js, Express, Socket.IO, browser geolocation, local JSON, Cloudflare Tunnel |
+| [FACE-DETECTOR](https://github.com/sayan08880/FACE-DETECTOR) | AI-powered face detection, confidence analysis, and SQLite-backed detection history | Flask, YOLOv8n, PyTorch, OpenCV, SQLite |
 | [TYPEME](https://github.com/sayan08880/TYPEME) | Typing-practice application with live progress and custom text | Node.js, Express, browser JavaScript, Web Audio API |
 
 ---
@@ -216,3 +217,31 @@ The server is an Express application. It serves static files and exposes `GET /a
 Install Node.js 18+ dependencies with `npm install` and start with `npm start`; open `http://localhost:5000`. The service can use a different port through `PORT`. The practice content is kept in `public/stories/stories.json`; the main typing logic and interface live under `public/js/` and `public/css/`.
 
 ---
+
+## 10. FACE-DETECTOR
+
+### Purpose and detection flow
+
+FACE-DETECTOR is a Flask web application that detects faces in uploaded JPG, JPEG, or PNG images using a locally stored YOLOv8n checkpoint. The interface provides numbered bounding boxes, individual confidence scores, image-level statistics, annotated image previews, and configurable detection thresholds.
+
+The browser sends the image to the Flask API as multipart form data. The backend validates the file extension, image format, upload size, and pixel count. Pillow decodes the image and applies EXIF orientation correction, then OpenCV converts it to a model-compatible array. The locally loaded YOLOv8n model performs inference and returns face bounding boxes and confidence scores. OpenCV draws the numbered annotations, and the API returns the original and annotated image views without saving image bytes to disk.
+
+Users can adjust a confidence threshold from 5% to 95%, compare multiple thresholds from one inference run, and download the annotated image. Detection confidence is a model score, not a calibrated probability or identity-match result.
+
+### Dashboard, analytics, and history
+
+The dashboard reports the number of images analysed, faces detected, average confidence, processing time, confidence distributions, recent trends, and model information. Detection metadata and face coordinates are stored in SQLite, while original and annotated image bytes remain in memory and are not persisted.
+
+History supports pagination, individual result details, individual record deletion, and confirmed deletion of all records. The application uses Flask-SQLAlchemy and Flask-Migrate/Alembic for database operations.
+
+### Architecture and running locally
+
+The main application entry point is `app.py`; backend modules handle routes, detection, validation, image processing, storage, analytics, database setup, and SQLAlchemy models. Templates and static assets provide the HTML, Liquid Glass-style CSS, JavaScript interface, and Chart.js analytics.
+
+Install the Python requirements, configure environment variables from `.env.example`, and run the Flask application or the Gunicorn-based production command. Optional HTTP Basic Authentication, upload limits, security headers, and non-cacheable API responses provide additional deployment protections.
+
+### Model and limitations
+
+The project uses a YOLOv8n `face` detection checkpoint from `models/best.pt`, trained on WIDER FACE with an input size of 640 pixels. Its reported checkpoint metrics are 84.0% precision, 58.8% recall, 67.4% mAP@50, and 35.8% mAP@50–95. These metrics do not guarantee results for every image, and recall can miss faces in difficult conditions.
+
+Inference is model detection only; the application does not identify or verify a person's identity. Face data and detection history should be handled according to applicable privacy and consent requirements.

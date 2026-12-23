@@ -144,6 +144,11 @@ I build practical projects across web development, AI, machine learning, network
     <td>Node.js, Express, Socket.IO, Leaflet</td>
 </tr>
 <tr>
+    <td><a href="https://github.com/sayan08880/FACE-DETECTOR">Face Detector</a></td>
+    <td>An AI-powered face detection web app with YOLOv8n, configurable confidence thresholds, analytics, annotated image previews, and detection history.</td>
+    <td>Python, Flask, YOLOv8, PyTorch, OpenCV, SQLite</td>
+</tr>
+<tr>
     <td><a href="https://github.com/sayan08880/TYPEME">TYPEME</a></td>
     <td>A typing-practice app with stories, custom text, live WPM and accuracy statistics, themes, and keyboard sounds.</td>
     <td>Node.js, Express, JavaScript, Web Audio</td>
